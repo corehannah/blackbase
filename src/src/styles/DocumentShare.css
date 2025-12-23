@@ -1,0 +1,11 @@
+.share-card {
+  background: #fff;
+  border-radius: 22px;
+  padding: 1.6rem;
+  border: 1px solid var(--border);
+  max-width: 540px;
+}
+
+.share-card p {
+  color: var(--muted);
+}
